@@ -4,7 +4,7 @@ const Car = (props) => {
     
   return (
     <div>
-        <h1>React P</h1>
+        <h1>React Pr</h1>
         <h2 style={{color:"black", backgroundColor:"grey"}}>I am a {props.color} {props.brand} {props.model}!</h2>
         
     </div>
